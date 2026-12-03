@@ -2398,7 +2398,7 @@ bool ssid_set_param_bool_value(void *obj_ins_context, char *param_name, bool out
             dm_rdk_vap_info->exists = output_value;
         }
 
-#if !defined(_WNXL11BWL_PRODUCT_REQ_) && !defined(_PP203X_PRODUCT_REQ_) && \
+#if !defined(_WNXL11BWL_PRODUCT_REQ_) && !defined(_AYXE51BWL_PRODUCT_REQ_) && !defined(_PP203X_PRODUCT_REQ_) && \
     !defined(_MERCURY_PRODUCT_REQ_)
         if (output_value == false) {
             wifi_util_error_print(WIFI_DMCLI,

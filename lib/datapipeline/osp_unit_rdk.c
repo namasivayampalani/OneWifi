@@ -77,7 +77,7 @@ bool osp_unit_serial_get(char *buff, size_t buffsz)
     return true;
 }
 
-#if defined(_WNXL11BWL_PRODUCT_REQ_)
+#if defined(_WNXL11BWL_PRODUCT_REQ_) || defined(_AYXE51BWL_PRODUCT_REQ_)
 bool osp_unit_id_get(char *buff, size_t buffsz)
 {
     if (!osp_unit_cache.id_cached)
