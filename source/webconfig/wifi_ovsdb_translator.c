@@ -111,6 +111,19 @@ struct ovs_vapname_cloudvifname_map  cloud_vif_map[] = {
     {"svc-g-ap-50",  "hotspot_secure_5g"},
     {"svc-g-ap-60",  "hotspot_secure_6g"},
 };
+#elif defined(_XE5_PRODUCT_REQ_)
+// XE5: DT / XB10-style cloud (OVSDB if_name) names for the two XE5 radios
+// (2.4G + 5G; wl2 / 6G is not used). The kernel interface names stay wl0.1 / wl1.1 /
+// wl0.7 / wl1.7 / wl0 / wl1 in rdk-wifi-hal; the join key is the vap name.
+// Only private, mesh backhaul and mesh STA VAPs.
+struct ovs_vapname_cloudvifname_map  cloud_vif_map[] = {
+    {"home-ap-24",   "private_ssid_2g"},
+    {"home-ap-50",   "private_ssid_5g"},
+    {"bhaul-ap-24",  "mesh_backhaul_2g"},
+    {"bhaul-ap-50",  "mesh_backhaul_5g"},
+    {"bhaul-sta-24", "mesh_sta_2g"},
+    {"bhaul-sta-50", "mesh_sta_5g"},
+};
 #elif defined(_HUB4_PRODUCT_REQ_) && !defined(_SR213_PRODUCT_REQ_)
 struct ovs_vapname_cloudvifname_map cloud_vif_map[] = {
        {"wl0",   "private_ssid_2g"},
